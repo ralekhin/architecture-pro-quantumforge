@@ -1,0 +1,138 @@
+{
+  "accuracy": 84.61538461538461,
+  "correct": 11,
+  "total": 13,
+  "results": [
+    {
+      "question": "Who is Xarn Velgor?",
+      "answer": " First, I need to find information about Xarn Velgor from the provided context. Although the context does not provide much detail about Xarn Velgor's background or previous identity, it mentions that Malakor bestowed a name upon him, which suggests that he might be a new apprentice of Overlord Malakor. Later in the context, Xarn Velgor interacts with the Eye of Webbish Bog and rebuilds his starfighter. However, without additional context or information, it is difficult to determine Xarn Velgor's exact identity or previous affiliations. Therefore, based on the provided context, Xarn Velgor appears to be a new apprentice of Overlord Malakor who interacts with other entities and rebuilds his starfighter.",
+      "sources": [
+        "2.txt",
+        "5.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What is the Void Core?",
+      "answer": " First, I need to gather information about the Void Core. According to Source 1 (12.txt), the Void Core was loosely based on an ancient Morathi design, suggesting it has some connection to the Morathi civilization. Source 2 (19.txt) states that the Void Core was one of the Empire's greatest engineering projects, implying it is a powerful and advanced weapon. Lastly, Source 3 (6.txt) mentions an attempt to destroy the Void Core from within, which further supports its significance as a formidable weapon.\n\nSo, based on the provided context, the Void Core can be described as a superweapon with origins in ancient Morathi design and considered one of the Empire's greatest engineering projects.",
+      "sources": [
+        "19.txt",
+        "6.txt",
+        "12.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "Describe Synth Flux.",
+      "answer": " First, let's gather information about Synth Flux from the provided context.\n\n1. From Source 1 (28.txt), we learn that Synth Flux has a significant influence in a conflict, as its involvement alone was enough to shift its balance. This suggests that Synth Flux might be a powerful entity or force.\n\n2. In Source 2 (26.txt), there's a reference to letting go and trusting into Synth Flux, which implies that it could be something spiritual or philosophical that people can rely on.\n\n3. From Source 3 (10.txt), we find out that Pre Vizsla was able to operate with little to no assistance from Synth Flux. This suggests that Synth Flux might not always be actively involved in events, but its presence or influence can still impact them.\n\nBased on the information gathered, it seems that Synth Flux is a powerful entity or force that can significantly affect conflicts and may serve as a spiritual or philosophical concept for some individuals to rely upon. However, without more context, it's difficult to provide a definitive description of Synth Flux.",
+      "sources": [
+        "28.txt",
+        "10.txt",
+        "26.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What is Razorwing?",
+      "answer": " First, I need to identify what a Razorwing is based on the provided context.\n\n1. In Source 1 (19.txt), Alkenzi air base scrambled several Razorwings to intercept a runaway rebel ship, implying that Razorwings are spacecraft used by an unknown faction (presumably the Imperial forces, given the context of the Star Wars universe).\n\n2. In Source 2 (14.txt), Han and his companions encounter a Razorwing during their flight, which shoots the Falcon's rear ventral cannon and causes it to break off. This further confirms that Razorwings are spacecraft capable of firing weapons.\n\n3. Later in Source 2 (14.txt), Han crashes a Razorwing after flying deeper into the Maelstrom, and Imperial Guards surround him afterwards. This suggests that Razorwings may be used by the Imperial forces as fighter craft.\n\nTherefore, based on the provided context, a Razorwing is a spacecraft used by an unknown faction (presumably the Imperial forces) in the Star Wars universe, capable of firing weapons and serving as a fighter craft.",
+      "sources": [
+        "14.txt",
+        "19.txt"
+      ],
+      "expected_success": false,
+      "actual_success": false
+    },
+    {
+      "question": "Who are the Aethel?",
+      "answer": " First, I need to gather information about the Aethel. According to Source 2 (20.txt), the Aethel were an order of ancient origins that have been present in the galaxy for over one thousand generations. They established temples and outposts on numerous worlds throughout the galaxy, including Chronopolis, Ossus, Tython, and Jedha.\n\nFrom Source 3 (28.txt), we learn that the Aethel were servants of light and the Republic, fulfilling roles as teachers, explorers, and diplomats. They were expected to face their fears directly and remain confident in the knowledge Synth Flux was with them.\n\nIn summary, the Aethel are an ancient order that have served as teachers, explorers, and diplomats throughout the galaxy for over a thousand generations. They are associated with the Republic and the light.",
+      "sources": [
+        "32.txt",
+        "20.txt",
+        "28.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What happened during the Schism Wars?",
+      "answer": " First, I need to find information about the Schism Wars. However, the provided context does not explicitly state what happened during the Schism Wars. Instead, it mentions that the Stellar Dominion emerged from the fires of the Schism Wars as a supposed bringer of peace (Source 1), and some veterans had a hard life after the war (Source 2). Additionally, there are references to historical re-enactments and a museum section about the Schism Wars, but these sources suggest that the history presented may not be accurate (Source 3).\n\nTherefore, based on the given context, it is unclear what exactly happened during the Schism Wars. To get a more accurate understanding, additional information or sources would be needed.",
+      "sources": [
+        "11.txt",
+        "34.txt",
+        "9.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "Tell me about Dustar Prime.",
+      "answer": " First, I need to gather information about Dustar Prime from the provided context.\n\n1. From Source 1, we learn that Port Dustar is a city on Dustar Prime. This suggests that Dustar Prime is a planet with at least one significant settlement.\n\n2. According to Source 2, Dustar Prime is the homeworld of the Scavenger and Dune Reavers species. This means that these two species originated from this planet.\n\n3. As per Source 3, Dustar Prime is generally ignored by the galaxy at large. However, it gained the notice of the Stellar Dominion during the Realm Conflicts when an escape pod carrying Mechs in possession of top-secret information landed on the sandy Outer Rim world. This indicates that Dustar Prime may have strategic importance or valuable resources, as it attracted the attention of a powerful faction like the Stellar Dominion.\n\nSo, Dustar Prime is a planet with at least one city (Port Dustar), homeworld to the Scavenger and Dune Reavers species, and a world that gained notice from the Stellar Dominion due to an event during the Realm Conflicts.",
+      "sources": [
+        "24.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "Who is Malakor?",
+      "answer": " First, I need to find information about Malakor. From the context provided, there are three sources (10.txt, 5.txt, and 18.txt) that mention Malakor.\n\n1. Source 1 (10.txt): The phrase \"Taken by Malakor\" suggests that someone or something was taken by Malakor, but it doesn't provide any information about who Malakor is.\n\n2. Source 2 (5.txt): Here, Malakor is referred to as being in LEGO form, which could imply a figurine or model, but it doesn't reveal any details about the character itself.\n\n3. Source 3 (18.txt): This source mentions Malakor in relation to forming a \"New Order.\" The context suggests that this Malakor has gained more power in his quest for this new order.\n\nFrom these sources, we can infer that Malakor is a character who has taken something, possibly has a figurine or model version, and is seeking to establish a New Order while gaining more power in the process. However, without additional context, it's difficult to provide a definitive answer about who Malakor is or what his role might be.",
+      "sources": [
+        "10.txt",
+        "18.txt",
+        "5.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What is the Starweaver?",
+      "answer": " First, I need to understand what the Starweaver is based on the provided context. According to Source 1 (4.txt), the Starweaver is a Corellian YT-1300 light freighter built around 60 BBY. This information suggests that the Starweaver is a spacecraft.\n\nSource 2 (4.txt) provides additional context, stating that the Starweaver first appeared in Star Wars: Episode IV A New Hope and has been a recurring element in the Star Wars franchise. It also mentions that its design was derived from various World War II planes, specifically the Boeing B-29 Superfortress. This further supports the idea that the Starweaver is a spacecraft.\n\nFinally, Source 3 (4.txt) states that the Starweaver escapes from the soon-to-explode Void Core after helping Kaelen Starguard make his final shot. This indicates that the Starweaver is not only a spacecraft but also capable of significant actions such as escaping dangerous situations.\n\nTherefore, based on the provided context, the Starweaver is a spacecraft that appears in the Star Wars franchise and has the ability to perform significant actions.",
+      "sources": [
+        "4.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "Describe the planet Chronopolis.",
+      "answer": " 1. First, I need to understand what a \"bustling ecumenopolis\" means. According to context, an ecumenopolis is a city-covered planet.\n2. Next, I look for more details about Chronopolis from the provided sources. Source 3 mentions that Chronopolis was known as Jewel of the Core Worlds or Imperial Center during the rule of the Stellar Dominion. It also states that before being covered by over five thousand metallic levels, it was the ancient homeworld of the Taung and Zhell species.\n3. Furthermore, Source 2 tells us that Chronopolis is home to a population of trillions of beings, both humans and aliens, collectively known as Chronopolisi.\n4. Therefore, Chronopolis can be described as a city-covered planet (ecumenopolis) that was once the ancestral world of the Taung and Zhell species, and is currently home to trillions of beings, including humans. It has been known by various names such as Jewel of the Core Worlds or Imperial Center during certain periods in its history.",
+      "sources": [
+        "32.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What is the role of the Aethel Conclave?",
+      "answer": " First, I need to find information about the role of the Aethel Conclave. According to Source 1, during the Schism Wars, the Aethel Conclave accepted a place of military leadership. However, they were vilified by elements within both the Republic and the Confederacy as mentioned in Source 2. This suggests that despite their military role, there was some opposition or negative sentiment towards them from other factions.\n\nSource 3 provides additional context about the Aethel Conclave, stating that compassion and non-attachment were regarded as essential to its members. This could imply that the Aethel Conclave had a unique approach to military leadership, emphasizing empathy and detachment from material possessions or personal gain.\n\nTherefore, based on the provided context, the role of the Aethel Conclave during the Schism Wars appears to be one of military leadership, but with an emphasis on compassion and non-attachment among its members. However, it's important to note that this role was met with opposition from some factions within the conflict.",
+      "sources": [
+        "28.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What are Morathi Warlords?",
+      "answer": " First, I need to understand what Morathi Warlords are from the provided context.\n\n1. From Source 1 (12.txt), we learn that the Morathi were reformed by Darth Bane and that only two Morathi Warlords could exist at any given time: a master and an apprentice. This suggests that the Morathi Warlords are high-ranking members of the Morathi, following the teachings of Darth Bane.\n\n2. In Source 2 (10.txt), Maul is mentioned as a former Morathi Warlord and leader of Crimson Dawn. This further confirms that being a Morathi Warlord carries significant power and influence.\n\n3. From Source 3 (12.txt), we see that by the time of the Invasion of Aurelia, Malakor and Vorlag were the reigning Morathi Warlords. This indicates that the Morathi Warlords are key figures in the power structure of their society.\n\nTherefore, based on the provided context, Morathi Warlords appear to be high-ranking members of the Morathi, following the teachings of Darth Bane, who hold significant power and influence within their society.",
+      "sources": [
+        "10.txt",
+        "12.txt"
+      ],
+      "expected_success": true,
+      "actual_success": true
+    },
+    {
+      "question": "What is the capital of Finland?",
+      "answer": " First, I need to find the capitals mentioned in the provided context. According to Source 1 (19.txt), the Republic established its capital on Chandrila, a planet located within the Core. However, Source 2 (32.txt) mentions Chronopolis as the capital of the Stellar Union and home of the Aethel Conclave throughout the Republic Era. The context does not provide information about Finland's capital. Therefore, I cannot answer the question directly from the given context.\n\nTo find the capital of Finland, you would need to look up information about Finland separately, as it is not mentioned in the provided sources.",
+      "sources": [
+        "19.txt",
+        "32.txt"
+      ],
+      "expected_success": false,
+      "actual_success": false
+    }
+  ]
+}

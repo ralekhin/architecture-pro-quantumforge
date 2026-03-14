@@ -1,0 +1,28 @@
+@startuml
+actor Cron as cron
+participant "Скрипт\nupdate_index.py" as script
+database "Папка с документами\nknowledge_base" as docs
+database "Файл состояния\nindex_state.json" as state
+database "Векторный индекс\nChromaDB" as index
+database "Лог-файл\nupdate.log" as log
+
+cron -> script : Запуск по расписанию (6:00 ежедневно)
+script -> docs : Сканировать файлы
+script <-- docs : Список файлов
+script -> state : Загрузить предыдущие хеши
+script <-- state : {filename: hash}
+script -> script : Сравнить и определить\nновые/изменённые/удалённые
+loop для каждого изменённого/нового файла
+    script -> docs : Прочитать содержимое
+    script <-- docs : Текст
+    script -> script : Разбить на чанки
+    script -> index : Удалить старые чанки (если были)
+    script -> index : Добавить новые чанки
+end
+loop для каждого удалённого файла
+    script -> index : Удалить чанки по метаданным
+end
+script -> state : Сохранить новые хеши
+script -> log : Записать результаты
+script --> cron : Завершение
+@enduml
