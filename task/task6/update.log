@@ -1,0 +1,119 @@
+2026-03-14 23:53:31,656 - INFO - ==================================================
+2026-03-14 23:53:31,656 - INFO - Starting index update...
+2026-03-14 23:53:31,656 - INFO - Loaded state with 0 files.
+2026-03-14 23:53:31,701 - INFO - New files: 36
+2026-03-14 23:53:31,701 - INFO - Changed files: 0
+2026-03-14 23:53:31,701 - INFO - Deleted files: 0
+2026-03-14 23:53:31,742 - INFO - Use pytorch device_name: mps
+2026-03-14 23:53:31,742 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-03-14 23:53:32,515 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:32,642 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:32,964 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:33,127 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:33,359 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:33,518 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:33,765 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:33,922 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-03-14 23:53:34,165 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:34,288 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:34,594 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:34,596 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-14 23:53:34,778 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:35,038 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-03-14 23:53:35,347 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:35,540 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:35,872 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:36,065 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:36,381 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:36,573 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:36,832 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-14 23:53:37,151 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-14 23:53:37,469 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:53:37,662 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-03-14 23:53:37,918 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-03-14 23:53:40,462 - INFO - Added 342 chunks from 29.txt
+2026-03-14 23:53:42,404 - INFO - Added 490 chunks from 15.txt
+2026-03-14 23:53:45,367 - INFO - Added 949 chunks from 14.txt
+2026-03-14 23:53:47,944 - INFO - Added 650 chunks from 28.txt
+2026-03-14 23:53:50,015 - INFO - Added 634 chunks from 16.txt
+2026-03-14 23:53:54,482 - INFO - Added 1520 chunks from 17.txt
+2026-03-14 23:54:02,529 - INFO - Added 2576 chunks from 13.txt
+2026-03-14 23:54:03,905 - INFO - Added 424 chunks from 12.txt
+2026-03-14 23:54:05,401 - INFO - Added 506 chunks from 10.txt
+2026-03-14 23:54:08,027 - INFO - Added 881 chunks from 11.txt
+2026-03-14 23:54:09,641 - INFO - Added 563 chunks from 9.txt
+2026-03-14 23:54:11,275 - INFO - Added 397 chunks from 8.txt
+2026-03-14 23:54:15,481 - INFO - Added 1204 chunks from 5.txt
+2026-03-14 23:54:16,281 - INFO - Added 241 chunks from 4.txt
+2026-03-14 23:54:19,381 - INFO - Added 1105 chunks from 6.txt
+2026-03-14 23:54:20,073 - INFO - Added 200 chunks from 7.txt
+2026-03-14 23:54:20,448 - INFO - Added 97 chunks from 3.txt
+2026-03-14 23:54:22,074 - INFO - Added 511 chunks from 2.txt
+2026-03-14 23:54:22,197 - INFO - Added 1 chunks from _malicious.txt
+2026-03-14 23:54:23,237 - INFO - Added 357 chunks from 0.txt
+2026-03-14 23:54:24,438 - INFO - Added 429 chunks from 1.txt
+2026-03-14 23:54:25,594 - INFO - Added 426 chunks from 34.txt
+2026-03-14 23:54:27,290 - INFO - Added 560 chunks from 20.txt
+2026-03-14 23:54:33,759 - INFO - Added 2576 chunks from 21.txt
+2026-03-14 23:54:34,497 - INFO - Added 130 chunks from 23.txt
+2026-03-14 23:54:35,071 - INFO - Added 132 chunks from 22.txt
+2026-03-14 23:54:36,792 - INFO - Added 471 chunks from 26.txt
+2026-03-14 23:54:37,985 - INFO - Added 416 chunks from 32.txt
+2026-03-14 23:54:38,429 - INFO - Added 121 chunks from 33.txt
+2026-03-14 23:54:38,956 - INFO - Added 145 chunks from 27.txt
+2026-03-14 23:54:39,251 - INFO - Added 91 chunks from 31.txt
+2026-03-14 23:54:40,506 - INFO - Added 431 chunks from 25.txt
+2026-03-14 23:54:44,754 - INFO - Added 1394 chunks from 19.txt
+2026-03-14 23:54:48,416 - INFO - Added 1239 chunks from 18.txt
+2026-03-14 23:54:49,277 - INFO - Added 279 chunks from 24.txt
+2026-03-14 23:54:49,334 - INFO - Added 2 chunks from 30.txt
+2026-03-14 23:54:49,334 - INFO - State updated with 36 files.
+2026-03-14 23:54:49,335 - INFO - Update completed in 77.68 seconds.
+2026-03-14 23:54:49,335 - INFO - Total chunks added: 22490
+2026-03-14 23:54:49,335 - INFO - ==================================================
+2026-03-14 23:55:13,510 - INFO - ==================================================
+2026-03-14 23:55:13,510 - INFO - Starting index update...
+2026-03-14 23:55:13,510 - INFO - Loaded state with 36 files.
+2026-03-14 23:55:13,547 - INFO - New files: 0
+2026-03-14 23:55:13,547 - INFO - Changed files: 0
+2026-03-14 23:55:13,547 - INFO - Deleted files: 0
+2026-03-14 23:55:13,548 - INFO - No changes detected. Exiting.
+2026-03-14 23:56:32,461 - INFO - ==================================================
+2026-03-14 23:56:32,461 - INFO - Starting index update...
+2026-03-14 23:56:32,461 - INFO - Loaded state with 36 files.
+2026-03-14 23:56:32,501 - INFO - New files: 0
+2026-03-14 23:56:32,501 - INFO - Changed files: 1
+2026-03-14 23:56:32,501 - INFO - Deleted files: 0
+2026-03-14 23:56:32,524 - INFO - Use pytorch device_name: mps
+2026-03-14 23:56:32,524 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-03-14 23:56:33,323 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:33,463 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:33,764 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:33,886 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:34,104 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:34,105 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-14 23:56:34,294 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:34,595 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:34,783 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-03-14 23:56:35,100 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:35,292 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:35,601 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:35,791 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:36,100 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-03-14 23:56:36,410 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:36,604 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:36,952 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:37,125 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:37,470 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:37,661 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:37,914 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-14 23:56:38,171 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-14 23:56:38,548 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 23:56:38,739 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-03-14 23:56:38,990 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-03-14 23:56:39,389 - INFO - Removing old chunks for changed file 0.txt
+2026-03-14 23:56:41,217 - INFO - Added 357 chunks from 0.txt
+2026-03-14 23:56:41,217 - INFO - State updated with 36 files.
+2026-03-14 23:56:41,217 - INFO - Update completed in 8.76 seconds.
+2026-03-14 23:56:41,217 - INFO - Total chunks added: 357
+2026-03-14 23:56:41,217 - INFO - ==================================================
